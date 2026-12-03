@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en-us" data-bs-theme="dark">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dave's Webpage</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" 
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous">
+  <link href="style1.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+  <header class="title">
+    <h1>Hobbies &amp; Interests</h1>
+  </header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container-fluid">
+
+      <a class="navbar-brand" href="home.html">
+        Dave's Website
+      </a>
+      <button class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarMenu"
+              aria-controls="navbarMenu"
+              aria-expanded="false"
+              aria-label="Toggle navigation">
+
+              <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarMenu">
+
+        <ul class="navbar-nav ms-auto">
+
+          <li class="nav-item">
+            <a class="nav-link" href="home.html">Home</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link active" href="about.html">Hobbies & Interests</a>
+          </li>
+
+          <li class="nav-item">
+
+          <a class="nav-link" href="resume.html">Work Experience</a>
+        </li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+  </nav>
+  <main id="main-content">
+    <div class="container my-5">
+
+      <div class="row g-4">
+
+        <div class="col-12 col-md-6 col-lg-4">
+
+          <figure class="card h-100 shadow-sm">
+
+            <button class="photo-button"
+                    type="button"
+                    onclick="openPhoto(this)"
+                    aria-label="View motorcycle photo">
+                  
+                    <img src="IMG_0770.jpeg"
+                         class="card-img-top"
+                         alt="Dave's motorcycle at a scenic lookout">
+                        
+            </button>
+
+            <figcaption class="card-body">
+              <h2 class="card-title-h4">
+                Mororcycle Adventures
+              </h2>
+
+              <p class="card-text">
+                My wife and I take trips every summer
+                to explore different places. Our most
+                recent trip was to Eureka Springs, AR.
+              </p>
+
+            </figcaption>
+
+          </figure>
+
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <figure class="card h-100 shadow-sm">
+
+            <button class="photo-button"
+                    type="button"
+                    onclick="openPhoto(this)"
+                    aria-label="View wind turbine photo">
+                  
+                    <img src="IMG_0978.jpeg"
+                         class="card-img-top"
+                         alt="Wind turbine under construction">
+                        
+            </button>
+
+            <figcaption class="card-body">
+              <h2 class="card-title-h4">
+                Wind Energy
+              </h2>
+
+              <p class="card-text">
+                I have worked in the wind industry
+                since 2015. My current role began
+                while the site was still under construction.
+              </p>
+
+            </figcaption>
+
+          </figure>
+
+        </div>
+                <div class="col-12 col-md-6 col-lg-4">
+          <figure class="card h-100 shadow-sm">
+
+            <button class="photo-button"
+                    type="button"
+                    onclick="openPhoto(this)"
+                    aria-label="View family motorsports photo">
+                  
+                    <img src="IMG_1002.jpeg"
+                         class="card-img-top"
+                         alt="Two children watching drag racing">
+                        
+            </button>
+
+            <figcaption class="card-body">
+              <h2 class="card-title-h4">
+                Family &amp; Motorsports
+              </h2>
+
+              <p class="card-text">
+                During the summer, we take the boys
+                to dragstrips and dirt track to watch
+                races and explore the pits.
+              </p>
+
+            </figcaption>
+
+          </figure>
+
+        </div>
+
+
+
+      </div>
+    </div>
+<div class="modal fade"
+     id="photo-dialog"
+     tabindex="-1"
+     aria-labelledby="photo-heading"
+     aria-hidden="true">
+
+    <div class="modal-dialog modal-lg modal-dialog-centered
+                modal-dialog-scrollable">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h2 class="modal-title h5" id="photo-heading">
+                    Photo Details
+                </h2>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close">
+
+                </button>
+
+            </div>
+
+            <div class="modal-body text-center">
+
+                <img id="focused-photo"
+                     src="IMG_0770.jpeg"
+                     class="img-fluid rounded mb-3"
+                     alt="">
+
+                <p id="photo-description"></p>
+
+            </div>
+
+            <div class="modal-footer">
+
+                <button type="button"
+                        class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+
+                    Close
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+  </main>
+  <footer>
+    <label for="text-size">Text size</label>
+    <input id="text-size" type="range" min="100" max="160" value="100" step="5" oninput="changeTextSize(this.value)">
+    <output id="text-size-value" for="text-size">100%</output>
+    <p>Thanks for viewing!</p>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
