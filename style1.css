@@ -13,13 +13,9 @@ padding:10px 20px 20px;
 }
 h1{font-size:2.25rem;}
 
-footer a {
-    color: black;
-    text-decoration: none;
-}
-a:hover, footer a:hover{
-  color:rgb(255,0,195);
-  transition:.3s;
+a:hover {
+    color:rgb(255,0,195);
+    transition:.3s;
 }
 a:focus-visible,
 button:focus-visible,
@@ -44,13 +40,6 @@ footer{
   cursor:pointer;
 }
 
-.button{
-  display:inline-block;
-  color:black;
-  margin:5px;
-  padding:8px;
-  text-decoration:none;
-}
 input {
     font: inherit;
 }
