@@ -14,6 +14,10 @@
 </head>
 
 <body>
+  <a href="#main-content"
+   class="visually-hidden-focusable">
+    Skip to main content
+</a>
   <header class="title">
     <h1>Hobbies &amp; Interests</h1>
   </header>
@@ -43,7 +47,7 @@
           </li>
 
           <li class="nav-item">
-            <a class="nav-link active" href="about.html">Hobbies & Interests</a>
+            <a class="nav-link active" href="about.html" aria-current="page">Hobbies & Interests</a>
           </li>
 
           <li class="nav-item">
@@ -216,7 +220,7 @@
   </main>
   <footer>
     <label for="text-size">Text size</label>
-    <input id="text-size" type="range" min="100" max="160" value="100" step="5" oninput="changeTextSize(this.value)">
+    <input id="text-size" type="range" min="100" max="200" value="100" step="5" oninput="changeTextSize(this.value)">
     <output id="text-size-value" for="text-size">100%</output>
     <p>Thanks for viewing!</p>
   </footer>

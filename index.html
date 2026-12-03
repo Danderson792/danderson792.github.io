@@ -15,6 +15,10 @@
 </head>
 
 <body>
+  <a href="#main-content"
+   class="visually-hidden-focusable">
+    Skip to main content
+</a>
   <header class="title">
     <h1>Welcome to Dave's Page!</h1>
   </header>
@@ -41,7 +45,7 @@
         <ul class="navbar-nav ms-auto">
 
           <li class="nav-item">
-            <a class="nav-link active" href="index.html">Home</a>
+            <a class="nav-link active" href="index.html" aria-current="page">Home</a>
           </li>
 
           <li class="nav-item">
@@ -98,15 +102,15 @@
       <div class="col-12 col-lg-6 text-center">
 
         <img src="IMG_2494.jpeg"
-             class="img-fluid rounded-4 shadow"
-             style="max-height: 450px;"
-             alt="Dave holding a chicken">
+          class="img-fluid rounded-4 shadow home-animation"
+          style="max-height: 450px;"
+          alt="Dave holding a chicken">
       </div>
     </div>
   </main>
   <footer>
     <label for="text-size">Text size</label>
-    <input id="text-size" type="range" min="100" max="160" value="100" step="5" oninput="changeTextSize(this.value)">
+    <input id="text-size" type="range" min="100" max="200" value="100" step="5" oninput="changeTextSize(this.value)">
     <output id="text-size-value" for="text-size">100%</output>
     <p>Thanks for viewing!</p>
   </footer>

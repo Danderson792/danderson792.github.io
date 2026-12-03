@@ -225,3 +225,40 @@ dialog::backdrop{
     flex-shrink: 0;
     margin-left: auto;
 }
+
+@keyframes photoEntrance {
+    from {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.home-animation {
+    animation: photoEntrance 1s ease-out;
+}
+
+@keyframes cardBounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+.card:hover,
+.card:focus-within {
+    animation: cardBounce 0.5s ease-in-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .home-animation,
+    .card:hover,
+    .card:focus-within {
+        animation: none;
+    }
+}
