@@ -32,8 +32,3 @@ function openPhoto(button) {
     );
 }
 
-
-
-function navigatePage(){
-  window.location.href = "about.html";  
-}
